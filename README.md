@@ -1,28 +1,59 @@
-# ZBRA Challenge
+# ZbraPasswordEngineChallenge
 
-- As instruções para o teste estão dentro do diretório `instructions`;
-- Indicamos que use React, Angular ou TypeScript (fique à vontade);
-- Você terá 3 dias para entregar o projeto (tudo bem se levar um pouco mais de tempo);
-- Consideraremos apenas código presente no branch `main`;
-- Com este projeto, queremos entender seus conhecimentos!
+This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.20.
 
-E por fim, esperamos que você entregue o seu melhor!
+## Development server
 
-## Uso de IA / LLMs
+To start a local development server, run:
 
-O uso de ferramentas de inteligência artificial (como GitHub Copilot, ChatGPT, Claude, entre outras) é **opcional** neste desafio. O resultado será avaliado independentemente do uso ou não de IA. Porém, caso seja utilizado, espera-se que o candidato:
+```bash
+ng serve
+```
 
-- **Compreenda** todo o código presente na solução entregue, independentemente de como foi gerado;
-- **Seja capaz de explicar** as decisões de arquitetura, padrões utilizados e o funcionamento geral da aplicação durante uma eventual revisão técnica;
-- **Não substitua o raciocínio próprio** pelo da IA: use as ferramentas como apoio, não como substituto do seu entendimento;
-- **Informe** no README da sua solução se e como utilizou ferramentas de IA durante o desenvolvimento.
+Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
 
-O objetivo do desafio é avaliar suas habilidades e conhecimentos. Entregas onde o candidato não consegue explicar o próprio código serão desclassificadas.
+## Code scaffolding
 
-Caso tenha utilizado ferramentas de IA, esperamos que o candidato inclua no repositório (branch `main`) os seguintes arquivos, quando aplicável:
+Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
 
-- **`CLAUDE.md`** (ou equivalente para a ferramenta utilizada): arquivo de configuração/instruções fornecidas ao modelo;
-- **`PLAN.md`**: planejamento ou roteiro gerado pela IA antes da implementação;
-- Quaisquer outros artefatos relevantes que descrevam as **skills, prompts ou estratégias** utilizadas durante o desenvolvimento.
+```bash
+ng generate component component-name
+```
 
-Esses arquivos nos ajudam a entender melhor como a IA foi utilizada no processo e fazem parte da avaliação.
+For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+
+```bash
+ng generate --help
+```
+
+## Building
+
+To build the project run:
+
+```bash
+ng build
+```
+
+This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+
+## Running unit tests
+
+To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+
+```bash
+ng test
+```
+
+## Running end-to-end tests
+
+For end-to-end (e2e) testing, run:
+
+```bash
+ng e2e
+```
+
+Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+
+## Additional Resources
+
+For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
