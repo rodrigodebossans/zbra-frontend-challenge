@@ -38,6 +38,10 @@ testem.log
 /typings
 __screenshots__/
 
+# Cypress artifacts
+e2e/cypress/screenshots/
+e2e/cypress/videos/
+
 # System files
 .DS_Store
 Thumbs.db
