@@ -1,7 +1,7 @@
 import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
 import { ReactiveFormsModule } from '@angular/forms';
 
-import { PasswordRegistrationFacade } from '../../../application/registration/password-registration.facade';
+import { PasswordRegistrationFacade } from '../../../application/password-registration/password-registration.facade';
 import { PASSWORD_VALIDATION_RULES } from '../../../domain/password/password-rules.token';
 import { PasswordValidationEngine } from '../../../domain/password/password-validation.engine';
 import { PasswordAdjacentEqualRule } from '../../../domain/password/rules/password-adjacent-equal.rule';

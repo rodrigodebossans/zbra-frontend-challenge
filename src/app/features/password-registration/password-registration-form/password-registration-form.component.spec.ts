@@ -2,7 +2,7 @@ import { provideZonelessChangeDetection, signal } from '@angular/core';
 import { type ComponentFixture, TestBed } from '@angular/core/testing';
 import { FormControl, FormGroup, Validators } from '@angular/forms';
 
-import { PasswordRegistrationFacade } from '../../../application/registration/password-registration.facade';
+import { PasswordRegistrationFacade } from '../../../application/password-registration/password-registration.facade';
 import { PasswordRegistrationFormComponent } from './password-registration-form.component';
 
 describe('PasswordRegistrationFormComponent', () => {
